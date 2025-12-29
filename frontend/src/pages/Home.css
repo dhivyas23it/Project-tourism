@@ -1,0 +1,278 @@
+.home-page {
+  width: 100%;
+  background: #ffffff;
+}
+
+/* HERO */
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+  color: #00bcd4;
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.primary-btn:hover {
+  background: #00acc1;
+}
+
+.secondary-btn {
+  background: white;
+  border: 2px solid #ff9800;
+  color: #ff9800;
+  padding: 14px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.secondary-btn:hover {
+  background: #ff9800;
+  color: white;
+}
+
+/* HERO IMAGES */
+.hero-images {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-images img {
+  width: 160px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* FEATURES */
+.features {
+  padding: 70px 80px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.features h2 {
+  margin-bottom: 40px;
+  color: #0f172a;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  color: #00bcd4;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 50px 30px;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-images {
+    justify-content: center;
+  }
+}
+
+
+
+/* 🔐 Login & Register buttons (Top Right) */
+.home-page {
+  position: relative;
+}
+
+.home-auth {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  gap: 15px;
+  z-index: 20;
+}
+
+.home-login-btn,
+.home-register-btn {
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Login */
+.home-login-btn {
+  background: transparent;
+  border: 2px solid #00bcd4;
+  color: #00bcd4;
+}
+
+.home-login-btn:hover {
+  background: #00bcd4;
+  color: white;
+}
+
+/* Register */
+.home-register-btn {
+  background: #ff9800;
+  border: none;
+  color: white;
+}
+
+.home-register-btn:hover {
+  background: #fb8c00;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .home-auth {
+    top: 15px;
+    right: 15px;
+  }
+
+  .home-login-btn,
+  .home-register-btn {
+    padding: 6px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+.home-auth {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  gap: 15px;
+  z-index: 999;
+}
+
+.home-login-btn {
+  background: transparent;
+  border: 2px solid #00bcd4;
+  color: #00bcd4;
+  padding: 8px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.home-login-btn:hover {
+  background: #00bcd4;
+  color: white;
+}
+
+.home-register-btn {
+  background: #ff9800;
+  border: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.home-register-btn:hover {
+  background: #fb8c00;
+}
+
+.home-page {
+  position: relative;
+}
+
+/* LOGIN / REGISTER */
+.home-auth {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  gap: 15px;
+  z-index: 999;
+}
+
+.home-login-btn {
+  background: transparent;
+  border: 2px solid #00bcd4;
+  color: #00bcd4;
+  padding: 8px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.home-login-btn:hover {
+  background: #00bcd4;
+  color: white;
+}
+
+.home-register-btn {
+  background: #ff9800;
+  border: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.home-register-btn:hover {
+  background: #fb8c00;
+}

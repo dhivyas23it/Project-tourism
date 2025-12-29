@@ -1,0 +1,88 @@
+.contact-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f4fbff;
+}
+
+.contact-page h1 {
+  text-align: center;
+  color: #0077b6;
+}
+
+.contact-page p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* LIST */
+.office-list {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* HORIZONTAL CARD */
+.office-horizontal-card {
+  background: white;
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+  animation: fadeIn 0.4s ease;
+}
+
+/* LEFT SIDE */
+.office-info {
+  flex: 1;
+}
+
+.office-info h2 {
+  color: #0077b6;
+  margin-bottom: 12px;
+}
+
+.address {
+  white-space: pre-line;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* RIGHT SIDE MAP */
+.office-map {
+  flex: 1.4;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.office-map iframe {
+  width: 100%;
+  height: 320px; /* LARGE MAP */
+  border: none;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .office-horizontal-card {
+    flex-direction: column;
+  }
+
+  .office-map iframe {
+    height: 260px;
+  }
+}

@@ -1,0 +1,118 @@
+/* FULL PAGE BACKGROUND */
+.itinerary-bg {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* DARK OVERLAY */
+.itinerary-overlay {
+  min-height: 100vh;
+  background: rgba(0, 91, 130, 0.51);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* CENTER CONTAINER */
+.itinerary-container {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+
+/* TITLES */
+.itinerary-container h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* FORM CARD */
+.itinerary-form-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+  animation: fadeUp 0.8s ease;
+}
+
+.itinerary-form-card input,
+.itinerary-form-card select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.itinerary-form-card button {
+  grid-column: 1 / -1;
+  padding: 14px;
+  background: #00bbd4;
+  border: none;
+  color: white;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.itinerary-form-card button:hover {
+  background: #0097a7;
+}
+
+/* RESULTS */
+.itinerary-results {
+  margin-top: 40px;
+  display: grid;
+  gap: 20px;
+}
+
+.day-card {
+  background: white;
+  color: #333;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: left;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  animation: fadeUp 0.5s ease;
+}
+
+.day-card h3 {
+  color: #0076b6;
+  margin-bottom: 6px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .itinerary-container h1 {
+    font-size: 2.2rem;
+  }
+
+  .day-card {
+    text-align: center;
+  }
+}

@@ -1,0 +1,125 @@
+.manage-bookings-page {
+  padding: 40px;
+  background: linear-gradient(to bottom, #eaf8ff, #ffffff);
+  min-height: 100vh;
+}
+
+/* Header */
+.bookings-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.bookings-header h1 {
+  font-size: 2.2rem;
+  color: #0077b6;
+}
+
+.bookings-header p {
+  color: #555;
+  margin-top: 6px;
+}
+
+/* Table Wrapper */
+.bookings-table-wrapper {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+/* Table */
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bookings-table th,
+.bookings-table td {
+  padding: 14px;
+  text-align: center;
+}
+
+.bookings-table th {
+  background: #f1f9ff;
+  color: #0077b6;
+  font-weight: 600;
+}
+
+.bookings-table tr {
+  transition: background 0.3s ease;
+}
+
+.bookings-table tr:hover {
+  background: #f9fcff;
+}
+
+/* Status badges */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.approved {
+  background: #e6f4ea;
+  color: #2e7d32;
+}
+
+.status.cancelled {
+  background: #fdecea;
+  color: #c62828;
+}
+
+/* Action buttons */
+.actions button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin: 0 4px;
+  transition: all 0.3s ease;
+}
+
+.actions .approve {
+  background: #0077b6;
+  color: white;
+}
+
+.actions .approve:hover {
+  background: #005f8f;
+}
+
+.actions .cancel {
+  background: #ff6b6b;
+  color: white;
+}
+
+.actions .cancel:hover {
+  background: #d84343;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .manage-bookings-page {
+    padding: 20px;
+  }
+
+  .bookings-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .bookings-table th,
+  .bookings-table td {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,30 @@
+.invoice-page {
+  min-height: 100vh;
+  background: #eef9ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.invoice-card {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.invoice-card h1 {
+  color: #0077b6;
+}
+
+.invoice-card button {
+  margin-top: 20px;
+  background: #00bcd4;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}

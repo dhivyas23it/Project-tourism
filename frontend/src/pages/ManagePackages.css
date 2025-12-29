@@ -1,0 +1,52 @@
+.manage-packages-page {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #eaf8ff, #ffffff);
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  color: #0077b6;
+}
+
+.table-wrapper {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  text-align: center;
+}
+
+th {
+  background: #f1f9ff;
+  color: #0077b6;
+}
+
+.actions button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  margin: 0 4px;
+  cursor: pointer;
+}
+
+.actions .view { background: #e3f2fd; color: #1976d2; }
+.actions .edit { background: #e8f5e9; color: #2e7d32; }
+.actions .delete { background: #fdecea; color: #c62828; }
+
+@media (max-width: 768px) {
+  .manage-packages-page { padding: 20px; }
+}

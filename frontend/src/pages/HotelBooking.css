@@ -1,0 +1,94 @@
+.hotel-booking-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #eef9ff, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 15px;
+}
+
+.hotel-booking-card {
+  background: white;
+  width: 450px;
+  max-width: 100%;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.6s ease;
+}
+
+.hotel-booking-card h1 {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 5px;
+}
+
+.hotel-booking-card p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.hotel-booking-card input,
+.hotel-booking-card select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.date-row {
+  display: flex;
+  gap: 10px;
+}
+
+.captcha-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.captcha {
+  background: #0077b6;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.captcha-row button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff9800, #ff6f00);
+  color: white;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

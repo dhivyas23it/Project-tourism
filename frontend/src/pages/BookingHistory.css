@@ -1,0 +1,49 @@
+.history-page {
+  min-height: 100vh;
+  background: #f4fbff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.history-table {
+  max-width: 900px;
+  margin: 30px auto;
+  display: grid;
+  gap: 20px;
+}
+
+.history-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease-in;
+}
+
+.history-actions {
+  text-align: right;
+}
+
+.amount {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+.status {
+  color: green;
+  font-weight: bold;
+}
+
+.history-actions button {
+  margin-top: 10px;
+  background: #00bcd4;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
